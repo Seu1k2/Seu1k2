@@ -24,7 +24,7 @@ jobs:
 
       # 뱀 속도 늦추기 (애니메이션 시간을 1.6배로)
       - name: slow down snake
-        run: perl -pi -e 's/(\d+)ms/int($1*1.6)."ms"/ge' dist/*.svg
+        run: sudo perl -pi -e 's/(\d+)ms/int($1*1.6)."ms"/ge' dist/*.svg
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
